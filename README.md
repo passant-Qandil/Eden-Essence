@@ -140,13 +140,20 @@ All product claims must be supported by verified information.
 | Static Posts | 6 | 33.3% |
 | **Total** | **18** | **100%** |
 
-### Content Assignment
+### Original Content Allocation
 
 The original content plan allocated three content pieces to each of the six registered team members, including one Reel, one Carousel, and one Static Post per member.
 
-However, actual participation differed from the original allocation. Ahmed Khaled Fouad Ahmed and Sherif Essam Nassr Mahmoud did not participate in the project activities or contribute to their assigned tasks.
+| Team Member | Original Allocation |
+|---|---|
+| Tamer | Content 1–3 |
+| Passant | Content 4–6 |
+| Sarah | Content 7–9 |
+| Eman | Content 10–12 |
+| Sherif | Content 13–15 |
+| Ahmed | Content 16–18 |
 
-The four participating team members completed the planned content deliverables.
+The table reflects the original allocation plan and does not necessarily represent actual individual contributions.
 
 ---
 
@@ -226,16 +233,45 @@ The following KPIs are aligned with the campaign's objectives and content strate
 - Maintain project documentation and ensure alignment with the instructor's requirements.
 - Support strategic planning and project implementation.
 
-### Participating Team Members
+### Team Participation and Contribution Record
 
-The following four members actively participated throughout the project:
+Throughout the entire project lifecycle, from the initial planning and research stages to the final implementation and deliverables, **Ahmed Khaled Fouad Ahmed and Sherif Essam Nassr Mahmoud did not participate in the project activities or contribute to the assigned tasks.**
 
-1. **Passant Muhammad Muhammad Qandil**
-2. **Tamer Mahmoud Abdel Aziz Mohamed**
-3. **Sarah Ismail Hamzah Ahmed**
-4. **Eman Adel Owias ElSaify**
+In contrast, **Passant Muhammad Muhammad Qandil, Tamer Mahmoud Abdel Aziz Mohamed, Sarah Ismail Hamzah Ahmed, and Eman Adel Owias ElSaify actively participated and fulfilled their assigned responsibilities to the fullest extent**, demonstrating commitment, cooperation, and accountability throughout the project.
 
-The participating team members collaborated throughout the project lifecycle, contributing to research, strategic planning, content development, campaign implementation, and project deliverables according to their assigned responsibilities.
+The four participating team members collaborated on the research, strategic planning, content development, campaign implementation, and project deliverables.
+
+---
+
+## 7. Project Files and Resources
+
+- **Google Drive – Project Files:** [Open Project Files](https://drive.google.com/drive/folders/13Rk-1fY4lR-uz7ZG09uceKC_pIAcHWXW)
+- **GitHub Repository:** [Eden Essence](https://github.com/passant-Qandil/Eden-Essence)
+- **Brand Website:** [Eden Essence Website](https://edenessence-eg.com/)
+- **Instagram:** [@edenessence.eg](https://www.instagram.com/edenessence.eg/)
+
+---
+
+## 8. Project Status
+
+**Current Status:** Campaign Execution Completed – Performance Evaluation in Progress
+
+The project has progressed from research and strategic planning to full campaign implementation.
+
+The four participating team members completed the 18 planned social media content pieces, covering Reels, Carousels, and Static Posts. The advertising campaign was also created and launched to support Eden Essence's marketing objectives.
+
+Content publishing officially started on October 30, 2026, in accordance with the approved content calendar.
+
+The project is currently in the performance evaluation phase, focusing on reviewing organic content performance, advertising results, audience engagement, reach, and qualified inquiries against the defined KPIs.
+
+The final assessment will be based on actual platform insights and available campaign data.
+
+---
+
+## Acknowledgment
+
+This project is developed as part of the Digital Marketing Specialist track under the Digital Egypt Pioneers Initiative (DEPI), with guidance from Dr. Tamer Elmoghazy.
+ibilities.
 
 ### Team Contribution Record
 
