@@ -153,7 +153,7 @@ The original content plan allocated three content pieces to each of the six regi
 | Sherif | Content 13–15 |
 | Ahmed | Content 16–18 |
 
-The table reflects the original allocation plan and does not necessarily represent actual individual contributions.
+This table represents the original allocation plan and does not necessarily reflect actual individual contributions.
 
 ---
 
@@ -233,13 +233,20 @@ The following KPIs are aligned with the campaign's objectives and content strate
 - Maintain project documentation and ensure alignment with the instructor's requirements.
 - Support strategic planning and project implementation.
 
-### Team Participation and Contribution Record
+### Participating Team Members and Contributions
+
+The four participating team members collaborated throughout the project lifecycle, contributing to research, strategic planning, content development, campaign implementation, and project deliverables.
+
+- **Passant Muhammad Muhammad Qandil:** Team coordination, project documentation, strategic planning, and follow-up on project deliverables.
+- **Tamer Mahmoud Abdel Aziz Mohamed:** Contributed to the team's research, planning, and assigned project deliverables.
+- **Sarah Ismail Hamzah Ahmed:** Contributed to the team's research, planning, and assigned project deliverables.
+- **Eman Adel Owias ElSaify:** Contributed to the team's research, planning, and assigned project deliverables.
+
+### Team Participation Record
 
 Throughout the entire project lifecycle, from the initial planning and research stages to the final implementation and deliverables, **Ahmed Khaled Fouad Ahmed and Sherif Essam Nassr Mahmoud did not participate in the project activities or contribute to the assigned tasks.**
 
 In contrast, **Passant Muhammad Muhammad Qandil, Tamer Mahmoud Abdel Aziz Mohamed, Sarah Ismail Hamzah Ahmed, and Eman Adel Owias ElSaify actively participated and fulfilled their assigned responsibilities to the fullest extent**, demonstrating commitment, cooperation, and accountability throughout the project.
-
-The four participating team members collaborated on the research, strategic planning, content development, campaign implementation, and project deliverables.
 
 ---
 
@@ -256,9 +263,11 @@ The four participating team members collaborated on the research, strategic plan
 
 **Current Status:** Campaign Execution Completed – Performance Evaluation in Progress
 
-The project has progressed from research and strategic planning to full campaign implementation.
+The project has progressed from research and strategic planning to campaign implementation.
 
-The four participating team members completed the 18 planned social media content pieces, covering Reels, Carousels, and Static Posts. The advertising campaign was also created and launched to support Eden Essence's marketing objectives.
+The four participating team members completed the 18 planned social media content pieces, covering Reels, Carousels, and Static Posts.
+
+The advertising campaign was also developed and implemented to support Eden Essence's marketing objectives.
 
 Content publishing officially started on October 30, 2026, in accordance with the approved content calendar.
 
