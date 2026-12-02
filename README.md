@@ -80,17 +80,14 @@ Based on the findings from the previous steps:
 
 ### Step 5: Marketing Mix and Social Media Content Strategy
 
-#### 5.1 Marketing Mix (7Ps)
+#### 5.1 Marketing Mix (4Ps)
 
-Develop a marketing mix aligned with Eden Essence's positioning, target audience, and business objectives.
+Develop a marketing mix aligned with Eden Essence's brand positioning, target audience, and business objectives.
 
-- **Product:** Present accurate product information and fragrance descriptions based on verified details.
-- **Price:** Communicate pricing and value without inventing discounts or unconfirmed offers.
-- **Place:** Direct customers to approved product links and ordering channels.
-- **Promotion:** Use appropriate content formats and promotional messaging to support awareness, trust, engagement, and purchase intent.
-- **People:** Encourage customer questions and address audience needs and preferences.
-- **Process:** Explain ordering, shipping, exchange, and return procedures based on verified policies.
-- **Physical Evidence:** Use authentic product and packaging visuals and only publish genuine, verifiable reviews and claims.
+- **Product:** Present the fragrance products, their characteristics, inspired fragrance profiles, and verified product information.
+- **Price:** Communicate product pricing, affordability, and value in relation to the target audience and market positioning.
+- **Place:** Identify the available distribution channels, digital platforms, and approved ordering methods.
+- **Promotion:** Use social media content, advertising campaigns, and promotional activities to increase brand awareness, build trust, encourage engagement, and support purchase intent.
 
 #### 5.2 Content Strategy and Content Calendar
 
@@ -145,18 +142,11 @@ All product claims must be supported by verified information.
 
 ### Content Assignment
 
-Each team member is assigned three content pieces, with one Reel, one Carousel, and one Static Post.
+The original content plan allocated three content pieces to each of the six registered team members, including one Reel, one Carousel, and one Static Post per member.
 
-| Team Member | Assigned Content |
-|---|---|
-| Tamer | Content 1–3 |
-| Passant | Content 4–6 |
-| Sarah | Content 7–9 |
-| Eman | Content 10–12 |
-| Sherif | Content 13–15 |
-| Ahmed | Content 16–18 |
+However, actual participation differed from the original allocation. Ahmed Khaled Fouad Ahmed and Sherif Essam Nassr Mahmoud did not participate in the project activities or contribute to their assigned tasks.
 
-The allocation describes the planned distribution of content responsibilities; it does not, by itself, confirm completion or participation.
+The four participating team members completed the planned content deliverables.
 
 ---
 
@@ -231,19 +221,59 @@ The following KPIs are aligned with the campaign's objectives and content strate
 
 **Passant Muhammad Muhammad Qandil**
 
-- Coordinate team progress and follow up on deliverables.
-- Help maintain alignment with the instructor's requirements.
-- Organize project documentation and deliverables.
+- Coordinate team activities and monitor project progress.
+- Organize project tasks and follow up on deliverables.
+- Maintain project documentation and ensure alignment with the instructor's requirements.
+- Support strategic planning and project implementation.
 
-### General Team Responsibilities
+### Participating Team Members
 
-Collect and document the required data, complete assigned deliverables, and follow each project step according to Dr. Tamer Elmoghazy's instructions and guidance.
+The following four members actively participated throughout the project:
 
-### Participation Status
+1. **Passant Muhammad Muhammad Qandil**
+2. **Tamer Mahmoud Abdel Aziz Mohamed**
+3. **Sarah Ismail Hamzah Ahmed**
+4. **Eman Adel Owias ElSaify**
 
-Team Participation & Contribution Statement
+The participating team members collaborated throughout the project lifecycle, contributing to research, strategic planning, content development, campaign implementation, and project deliverables according to their assigned responsibilities.
 
-Throughout the entire project lifecycle, from the initial planning and research stages to the final implementation and deliverables, Ahmed Khaled Fouad Ahmed and Sherif Essam Nassr Mahmoud did not participate in the project activities or contribute to the assigned tasks.
+### Team Contribution Record
+
+Throughout the entire project lifecycle, from the initial planning and research stages to the final implementation and deliverables, **Ahmed Khaled Fouad Ahmed and Sherif Essam Nassr Mahmoud did not participate in the project activities or contribute to the assigned tasks.**
+
+In contrast, **Passant Muhammad Muhammad Qandil, Tamer Mahmoud Abdel Aziz Mohamed, Sarah Ismail Hamzah Ahmed, and Eman Adel Owias ElSaify actively participated and fulfilled their assigned responsibilities to the fullest extent**, demonstrating commitment, cooperation, and accountability throughout the project.
+
+---
+
+## 7. Project Files and Resources
+
+- **Google Drive – Project Files:** [Open Project Files](https://drive.google.com/drive/folders/13Rk-1fY4lR-uz7ZG09uceKC_pIAcHWXW)
+- **GitHub Repository:** [Eden Essence](https://github.com/passant-Qandil/Eden-Essence)
+- **Brand Website:** [Eden Essence Website](https://edenessence-eg.com/)
+- **Instagram:** [@edenessence.eg](https://www.instagram.com/edenessence.eg/)
+
+---
+
+## 8. Project Status
+
+**Current Status:** Campaign Execution Completed – Performance Evaluation in Progress
+
+The project has progressed from research and strategic planning to full campaign implementation.
+
+The four participating team members completed the 18 planned social media content pieces, covering Reels, Carousels, and Static Posts. The advertising campaign was also created and launched to support Eden Essence's marketing objectives.
+
+Content publishing officially started on October 30, 2026, in accordance with the approved content calendar.
+
+The project is currently in the performance evaluation phase, focusing on reviewing organic content performance, advertising results, audience engagement, reach, and qualified inquiries against the defined KPIs.
+
+The final assessment will be based on actual platform insights and available campaign data.
+
+---
+
+## Acknowledgment
+
+This project is developed as part of the Digital Marketing Specialist track under the Digital Egypt Pioneers Initiative (DEPI), with guidance from Dr. Tamer Elmoghazy.
+ad Ahmed and Sherif Essam Nassr Mahmoud did not participate in the project activities or contribute to the assigned tasks.
 
 In contrast, Passant Muhammad Muhammad Qandil, Tamer Mahmoud Abdel Aziz Mohamed, Sarah Ismail Hamzah Ahmed, and Eman Adel Owias ElSaify actively participated and fulfilled their assigned responsibilities to the fullest extent, demonstrating commitment, cooperation, and accountability throughout the project.
 ---
